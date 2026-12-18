@@ -1,6 +1,6 @@
-<h1 align="center">The curtains OPEN on a BRAND NEW STAGE!~</h1>
+<h2 align="center">The curtains OPEN on a BRAND NEW STAGE!~</h2>
 
-<img width="213" height="126" alt="smc" src="https://github.com/user-attachments/assets/22442023-93a5-443f-8633-4bc4a32a89cd" />
+<p align="center><img width="213" height="126" alt="smc" src="https://github.com/user-attachments/assets/22442023-93a5-443f-8633-4bc4a32a89cd" /></p>
 
 My GIF isn't working...!!! What a SHAME!!!
 
