@@ -27,7 +27,7 @@ Now, now! That is far besides the point of introduction. I seem to have led myse
 
   For interaction, do note that I have an anxiety disorder. I will hesitate before responses and take a while between them. - I will also behave childishly sometimes! Don't pay it any mind please.
 
-  Also... STRICT DNI TO LUMINESYRUP SUPPORTERS!!! I don't want to talk to you fools. >:(
+  Check my DNI on pronouns.cc... 
   
   WIP!!! DO NOT EXPECT MUCH RIGHT NOW!!!
 
